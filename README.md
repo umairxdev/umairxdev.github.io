@@ -1,78 +1,20 @@
-# Umair Ahmed — Portfolio
+# Umair Ahmed
 
-**AI & Automation Engineer**
+A personal portfolio built with React and Vite. The production build includes the full profile in the HTML. The illustration, fonts, project screenshots and résumé are served from the site itself.
 
-[![Deployed](https://img.shields.io/badge/LIVE-SITE-ED8B2F?style=flat&labelColor=050505)](https://umairxdev.github.io)
-[![React](https://img.shields.io/badge/React-19-61DAFB?style=flat&labelColor=050505)](https://react.dev)
-[![Vite](https://img.shields.io/badge/Vite-6-646CFF?style=flat&labelColor=050505)](https://vitejs.dev)
+## Running locally
 
----
+Use Node 20 or later. Install packages with `npm ci` and run `npm run dev` for editing. Run `npm run build` and then `npm run preview` to check the production version. The existing GitHub Pages workflow publishes `dist/` when changes reach the main or master branch.
 
-> Turning complex problems into elegant solutions.
+## Updating the profile
 
-A minimal, high-performance portfolio built with a brutalist developer aesthetic. No frameworks. No templates. Pure code.
+- Edit featured projects, repositories, contact details and roles in `src/content.js`.
+- The bio, education and awards are in `src/App.jsx`. The art panel and tissue comparison are in `src/components/Artwork.jsx`.
+- Replace `public/Umair_Resume.pdf` to update both résumé links. The copy supplied for this version includes the phone number from the original résumé.
+- Keep the public profile and thumbnail URLs in `index.html` aligned with the hosting domain.
 
-## Live
+## Credits
 
-**[umairxdev.github.io](https://umairxdev.github.io)**
+The two [Islamabad illustrations](ARTWORK.md) were created for this portfolio. The site uses Newsreader and Geist via Fontsource. Lumen's icon and screenshots come from [Lumen](https://github.com/umairxdev/Lumen) and the DeepVoice image shows the [project interface](https://deepvoice-shield-frontend.vercel.app/).
 
----
-
-## What I Do
-
-| Service | Expertise |
-|---------|-----------|
-| **AI Automation** | LangChain, n8n, custom bots, autonomous agents, workflow orchestration |
-| **LLM Training & Fine-Tuning** | LoRA, QLoRA, RLHF, PEFT, full pipeline from data prep to deployment |
-| **Web Applications** | React, Next.js, TypeScript, FastAPI, Node.js |
-| **No-Code Automation** | n8n, Zapier, Make, webhooks, API integrations |
-| **Desktop & Mobile Apps** | Rust, Tauri, Kotlin, Jetpack Compose, Electron, React Native |
-
----
-
-## Tech Stack
-
-```
-Frontend    React 19, Vite 6, CSS3
-Typography  Syne (display), JetBrains Mono (body)
-Deploy      GitHub Actions → GitHub Pages
-```
-
-## Features
-
-- Hanging light theme toggle with Verlet rope physics
-- SVG grid background with intersection markers
-- Custom cursor with smooth follow
-- Click sound effects (Web Audio API)
-- Responsive hamburger navigation
-- Intersection Observer scroll animations
-- Noise texture overlay
-
-## Getting Started
-
-```bash
-git clone https://github.com/umairxdev/umairxdev.github.io.git
-cd umairxdev.github.io
-npm install
-npm run dev
-```
-
-## Deployment
-
-Push to `main` triggers automatic deployment via GitHub Actions.
-
-```bash
-git push origin main
-```
-
----
-
-## Contact
-
-| Platform | Link |
-|----------|------|
-| Email | umair@example.com |
-| GitHub | [github.com/umairxdev](https://github.com/umairxdev) |
-| LinkedIn | [linkedin.com/in/umairxdev](https://linkedin.com/in/umairxdev) |
-
----
+The tissue examples come from the [HistoXAI-CRC comparison](https://github.com/umairxdev/HistoXAI-CRC/blob/main/results/gradcam.png). The original tissue images are by [Kather et al. (2016)](https://doi.org/10.5281/zenodo.53169) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The project added labels and Grad-CAM overlays. This site displays cropped views from the published pairs and a WebP encoding of the original figure.
